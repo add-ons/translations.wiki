@@ -9,4 +9,4 @@ Currently the following add-ons are collaborating with Kodi-addons for translati
 - [script.module.inputstreamhelper](https://github.com/emilsvennesson/script.module.inputstreamhelper)
 - [service.upnext](https://github.com/im85288/service.upnext)
 
-> Feel free to add your Kodi add-on if you like to collaborate on translations.
+> Add your Kodi add-on if you like to collaborate on translations as well.

@@ -1,6 +1,7 @@
 Currently the following add-ons are collaborating with Kodi-addons for translations:
 
 - [plugin.audio.vrt.radio](https://github.com/kodi-addons/plugin.audio.vrt.radio)
+- [plugin.video.regiotv](https://github.com/kodi-addons/plugin.video.regiotv)
 - [plugin.video.viervijfzes](https://github.com/kodi-addons/plugin.video.viervijfzes)
 - [plugin.video.vrt.nu](https://github.com/pietje666/plugin.video.vrt.nu)
 - [plugin.video.vtm.go](https://github.com/kodi-addons/plugin.video.vtm.go)

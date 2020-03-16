@@ -12,10 +12,11 @@ Currently the following add-ons are collaborating with Kodi-addons for translati
 
 ### Regional (specific languages only)
 
+- [plugin.video.hbogoeu](https://github.com/arvvoid/plugin.video.hbogoeu) *-- [Supported countries only](https://github.com/arvvoid/plugin.video.hbogoeu/issues/3)*
 - [plugin.audio.vrt.radio](https://github.com/kodi-addons/plugin.audio.vrt.radio) *-- Dutch, English*
 - [plugin.video.viervijfzes](https://github.com/kodi-addons/plugin.video.viervijfzes) *-- Dutch, English*
 - [plugin.video.vrt.nu](https://github.com/pietje666/plugin.video.vrt.nu) *-- Dutch, English*
 - [plugin.video.vtm.go](https://github.com/kodi-addons/plugin.video.vtm.go) *-- Dutch, English*
-- [plugin.video.hbogoeu](https://github.com/arvvoid/plugin.video.hbogoeu) *-- [Supported countries only](https://github.com/arvvoid/plugin.video.hbogoeu/issues/3)*
+
 
 > Add your Kodi add-on if you like to collaborate on translations as well.

@@ -12,8 +12,10 @@ Currently the following add-ons are collaborating with Kodi-addons for translati
 
 > Add your Kodi add-on if you like to collaborate on translations as well.
 
-### Regional (specific languages)
+### Regional (specific languages only)
 
 - [plugin.video.viervijfzes](https://github.com/kodi-addons/plugin.video.viervijfzes) *-- Dutch, English*
 - [plugin.video.vrt.nu](https://github.com/pietje666/plugin.video.vrt.nu) *-- Dutch, English*
 - [plugin.video.vtm.go](https://github.com/kodi-addons/plugin.video.vtm.go) *-- Dutch, English*
+
+> Add your Kodi add-on if you like to collaborate on translations as well.

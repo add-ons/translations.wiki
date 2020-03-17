@@ -2,7 +2,7 @@ Currently the following add-ons are collaborating with Kodi-addons for translati
 
 ### International (all languages)
 
-- [plugin.video.euronews](https://github.com/Twilight0/plugin.video.euronews)
+- [plugin.video.euronews.com](https://github.com/Twilight0/plugin.video.euronews.com)
 - [plugin.video.netflix](https://github.com/CastagnaIT/plugin.video.netflix)
 - [plugin.video.regiotv](https://github.com/kodi-addons/plugin.video.regiotv)
 - [screensaver.turnoff](https://github.com/kodi-addons/screensaver.turnoff)

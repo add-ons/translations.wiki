@@ -4,7 +4,7 @@ Currently the following add-ons are collaborating with Kodi-addons for translati
 
 ### International (all languages)
 
-- [plugin.video.euronews.com](https://github.com/Twilight0/plugin.video.euronews.com) -- [#2](/add-ons/translations/issues/2)
+- [plugin.video.euronews.com](https://github.com/Twilight0/plugin.video.euronews.com) ([#2](/add-ons/translations/issues/2))
 - [plugin.video.netflix](https://github.com/CastagnaIT/plugin.video.netflix)
 - [plugin.video.regiotv](https://github.com/kodi-addons/plugin.video.regiotv)
 - [screensaver.turnoff](https://github.com/kodi-addons/screensaver.turnoff)
@@ -12,7 +12,7 @@ Currently the following add-ons are collaborating with Kodi-addons for translati
 - [service.upnext](https://github.com/im85288/service.upnext)
 
 #### In scope
-- [inputstream.adaptive](https://github.com/peak3d/inputstream.adaptive) -- [#1](/add-ons/translations/issues/1)
+- [inputstream.adaptive](https://github.com/peak3d/inputstream.adaptive) ([#1](/add-ons/translations/issues/1))
 
 ### Regional (specific languages only)
 

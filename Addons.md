@@ -11,6 +11,9 @@ Currently the following add-ons are collaborating with Kodi-addons for translati
 - [script.module.inputstreamhelper](https://github.com/emilsvennesson/script.module.inputstreamhelper)
 - [service.upnext](https://github.com/im85288/service.upnext)
 
+#### In scope
+- [inputstream.adaptive](https://github.com/peak3d/inputstream.adaptive)
+
 ### Regional (specific languages only)
 
 - [plugin.video.hbogoeu](https://github.com/arvvoid/plugin.video.hbogoeu)

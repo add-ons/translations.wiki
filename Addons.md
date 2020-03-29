@@ -1,4 +1,4 @@
-Currently the following add-ons are collaborating with Kodi-addons for translations:
+Currently the following add-ons are collaborating for translations:
 
 > Add your Kodi add-on below if you like to collaborate on translations as well.
 

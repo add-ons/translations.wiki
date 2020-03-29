@@ -16,9 +16,9 @@ Currently the following add-ons are collaborating with Kodi-addons for translati
 
 ### Regional (specific languages only)
 
+- [plugin.audio.vrt.radio](https://github.com/kodi-addons/plugin.audio.vrt.radio) *-- Dutch only*
 - [plugin.video.hbogoeu](https://github.com/arvvoid/plugin.video.hbogoeu)
   *-- [Supported countries only](https://github.com/arvvoid/plugin.video.hbogoeu/issues/3)*
-- [plugin.audio.vrt.radio](https://github.com/kodi-addons/plugin.audio.vrt.radio) *-- Dutch only*
 - [plugin.video.viervijfzes](https://github.com/kodi-addons/plugin.video.viervijfzes) *-- Dutch only*
 - [plugin.video.vrt.nu](https://github.com/pietje666/plugin.video.vrt.nu) *-- Dutch only*
 - [plugin.video.vtm.go](https://github.com/kodi-addons/plugin.video.vtm.go) *-- Dutch only*

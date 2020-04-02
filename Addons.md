@@ -10,6 +10,7 @@ Currently the following add-ons are collaborating for translations:
 - [plugin.video.regiotv](https://github.com/kodi-addons/plugin.video.regiotv)
 - [screensaver.turnoff](https://github.com/kodi-addons/screensaver.turnoff)
 - [script.module.inputstreamhelper](https://github.com/emilsvennesson/script.module.inputstreamhelper)
+  ([#5](/add-ons/translations/issues/5))
 - [service.upnext](https://github.com/im85288/service.upnext)
   ([#4](/add-ons/translations/issues/4))
 

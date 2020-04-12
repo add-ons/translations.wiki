@@ -11,6 +11,8 @@ Currently the following add-ons are collaborating for translations:
 - [screensaver.turnoff](https://github.com/kodi-addons/screensaver.turnoff)
 - [script.module.inputstreamhelper](https://github.com/emilsvennesson/script.module.inputstreamhelper)
   ([#5](/add-ons/translations/issues/5))
+- [plugin.program.yt-setup](https://github.com/Twilight0/plugin.program.yt-setup)
+  ([#6](/add-ons/translations/issues/6))
 - [service.upnext](https://github.com/im85288/service.upnext)
   ([#4](/add-ons/translations/issues/4))
 

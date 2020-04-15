@@ -9,6 +9,7 @@ Currently the following add-ons are collaborating for translations:
 - [plugin.video.euronews.com](https://github.com/Twilight0/plugin.video.euronews.com)
   ([#2](/add-ons/translations/issues/2))
 - [plugin.video.netflix](https://github.com/CastagnaIT/plugin.video.netflix)
+  ([#6](/add-ons/translations/issues/7))
 - [plugin.video.regiotv](https://github.com/kodi-addons/plugin.video.regiotv)
 - [screensaver.turnoff](https://github.com/kodi-addons/screensaver.turnoff)
 - [script.module.inputstreamhelper](https://github.com/emilsvennesson/script.module.inputstreamhelper)
